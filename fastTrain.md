@@ -20,6 +20,7 @@ A introdução do sistema de posicionamento global (GPS) eliminou a necessidade 
 Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos melhorias nesse sistema. Por isso utilizaremos o reuso no nível de componentes, usando como técnica o desenvolvimento baseado em componentes.
 
 
-Owners:                                                                                                                                               Enzo Benvenuti                                                                                                                                     Gabriel Carvalho                                                                                                                                  
+Owners:                                                                                                                                               Enzo Benvenuti                                                                                                                                     
+ Gabriel Carvalho                                                                                                                                  
 Leonardo Guerra                                                                                                                                     
 Thiago Araujo
