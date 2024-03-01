@@ -21,7 +21,6 @@ Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos mel
 
 
 Owners:  
-Enzo Benvenuti
-Gabriel Carvalho
-Leonardo Guerra  
+Enzo Benvenuti                                                                                                                                     Gabriel Carvalho                                                                                                                                  
+Leonardo Guerra                                                                                                                                     
 Thiago Araujo
