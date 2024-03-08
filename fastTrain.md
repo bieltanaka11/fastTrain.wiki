@@ -21,11 +21,14 @@ Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos mel
 
 # Modelagem dos processos como é hoje
 
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/53fe01d1-8ab5-4952-93c7-d2ed554ee95e)
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/e60cfc9e-f206-450f-ba98-831d15a03a09)
 
 
 
-# Owners:                                                                                                                                               Enzo Benvenuti                                                                                                                                     
+
+# Owners:                                                                                                                                               
+                                                                                                                                                      
+ Enzo Benvenuti                                                                                                                                     
  Gabriel Carvalho                                                                                                                                  
 Leonardo Guerra                                                                                                                                     
 Thiago Araujo
