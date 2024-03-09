@@ -9,13 +9,16 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 
 
 
-*Área de domínio do projeto:* Transporte
- 
-*Justificativa*: Acreditamos que é uma demanda que afeta milhões de pessoas diariamente e que seria uma solução muito útil.
-Algumas referências que comprovam os problemas relatados nas linhas do transporte metropolitano:
-https://www.reclameaqui.com.br/viamobilidade/trem-lento-e-demorando-nas-estacoes_W2Pq0fz7ThFkM1bF/
-https://www.mobilize.org.br/noticias/11658/google-mostra-linhas-de-tremmetro-mais-cheias-do-mundo-sp-na-lista.html
-https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2023/09/25/trens-lotados-e-estrutura-precaria-entenda-principais-reclamacoes-de-passageiros-que-usam-a-linha-11-coral-da-cptm.ghtml
+*Área de domínio do projeto:* Transporte                                                                                                  
+ *Justificativa*: Acreditamos que é uma demanda que afeta milhões de pessoas diariamente e que seria uma solução muito útil.
+
+# Project Model Canvas
+
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/7be0aa00-3748-4797-95ae-4935eadf942f)
+
+# Modelagem dos processos como é hoje
+
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/e60cfc9e-f206-450f-ba98-831d15a03a09)
 
 *Pesquisa de reuso*: Outros sistemas de software utilizados pela prefeitura, que utilizam os mesmos conceitos que abordaremos neste projeto.
 
@@ -25,12 +28,14 @@ A introdução do sistema de posicionamento global (GPS) eliminou a necessidade 
 
 Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos melhorias nesse sistema. Por isso utilizaremos o reuso no nível de componentes, usando como técnica o desenvolvimento baseado em componentes.
 
-# Modelagem dos processos como é hoje
-
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/e60cfc9e-f206-450f-ba98-831d15a03a09)
 
 
+# Referências
 
+Algumas referências que comprovam os problemas relatados nas linhas do transporte metropolitano:
+https://www.reclameaqui.com.br/viamobilidade/trem-lento-e-demorando-nas-estacoes_W2Pq0fz7ThFkM1bF/
+https://www.mobilize.org.br/noticias/11658/google-mostra-linhas-de-tremmetro-mais-cheias-do-mundo-sp-na-lista.html
+https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2023/09/25/trens-lotados-e-estrutura-precaria-entenda-principais-reclamacoes-de-passageiros-que-usam-a-linha-11-coral-da-cptm.ghtml
 
 # Owners:                                                                                                                                               
                                                                                                                                                       
