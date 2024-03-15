@@ -16,9 +16,14 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/7be0aa00-3748-4797-95ae-4935eadf942f)
 
-# Modelagem dos processos como é hoje
+# Modelagem As Is
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/e60cfc9e-f206-450f-ba98-831d15a03a09)
+
+# Modelagem To be
+
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/261c8fde-5295-4fe7-a0ec-19e25cc2bc58)
+
 
 *Pesquisa de reuso*: Outros sistemas de software utilizados pela prefeitura, que utilizam os mesmos conceitos que abordaremos neste projeto.
 
