@@ -24,6 +24,11 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/261c8fde-5295-4fe7-a0ec-19e25cc2bc58)
 
+# Casos de Uso
+
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/86ccd8fc-c5b9-470a-9c0c-6c562656b82f)
+
+
 # Requisitos não funcionais
 
 ### Desempenho
