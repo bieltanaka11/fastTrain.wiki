@@ -24,6 +24,45 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/261c8fde-5295-4fe7-a0ec-19e25cc2bc58)
 
+# Requisitos não funcionais
+
+### Desempenho
+
+- O sistema deve ser capaz de processar grandes volumes de dados de forma eficiente para calcular e atualizar as rotas dos trens em tempo real.
+- As consultas ao banco de dados devem ser rápidas e eficientes, garantindo tempos de resposta rápidos mesmo durante períodos de pico.
+
+### Escalabilidade
+
+- O sistema deve ser capaz de lidar com um aumento significativo no número de usuários e estações sem comprometer o desempenho.
+- Deve ser possível adicionar novos servidores ou recursos de forma transparente para lidar com o crescimento do sistema.
+
+### Disponibilidade
+
+- O sistema deve estar disponível durante todo o funcionamento da linha para garantir que os passageiros possam acessar informações sobre os trens e suas rotas.
+
+- Deve ser implementado um sistema de redundância para garantir alta disponibilidade, minimizando o tempo de inatividade em caso de falha de hardware ou software.
+
+### Segurança
+
+- Todas as comunicações entre os diferentes componentes do sistema devem ser criptografadas para proteger os dados dos usuários.
+
+- Deve ser implementado um controle de acesso rigoroso para garantir que apenas usuários autorizados possam acessar e modificar as informações do sistema.
+
+### Confiabilidade
+
+- O sistema deve ser robusto o suficiente para lidar com falhas de hardware ou software sem comprometer a integridade dos dados ou a funcionalidade do sistema.
+
+- Deve ser implementado um sistema de backup regular para garantir a recuperação rápida em caso de perda de dados.
+
+### Manutenção
+
+- O sistema deve ser projetado de forma modular e bem documentada para facilitar a manutenção e a implementação de futuras atualizações.
+
+- Deve ser implementado um sistema de monitoramento para detectar e corrigir proativamente quaisquer problemas que possam surgir no sistema.
+
+
+---
+
 
 *Pesquisa de reuso*: Outros sistemas de software utilizados pela prefeitura, que utilizam os mesmos conceitos que abordaremos neste projeto.
 
