@@ -35,14 +35,19 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 - Atores: Usuário e Sistema
 
 - Fluxo Principal: 
+
 Usuário aciona o botão de parada.
+
 Trem recebe um alerta de parada.
+
 Trem realiza parada na estação seguinte.
+
 Usuário desembarca do trem
 
 - Fluxo Alternativo:
 
 Botão de parada não é acionado.
+
 Sistema determina se vai realizar parada.
 
 ### UC-02
@@ -50,7 +55,9 @@ Sistema determina se vai realizar parada.
 
 - Fluxo Principal:
 O passageiro acessa o sistema de informações da estação.
+
 O sistema exibe o mapa da estação de trem.
+
 O passageiro visualiza e utiliza o mapa para localizar áreas relevantes.
 
 
