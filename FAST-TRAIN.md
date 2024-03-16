@@ -12,7 +12,7 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 *Área de domínio do projeto:* Transporte                                                                                                  
  *Justificativa*: Acreditamos que é uma demanda que afeta milhões de pessoas diariamente e que seria uma solução muito útil.
 
-# Project Model Canvas
+# Project Model Canvas                 
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/3bf5722d-3e28-4fd8-8eda-354aa40cebbf)
 
