@@ -29,12 +29,9 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 #### Modelo Canvas
 - Objetivo: Síntese do projeto em uma visão geral.
 - Autor: Criado em colaboração pela equipe.
-#### Requisitos
+#### Requisitos Não Funcionais
 - Objetivo: Enumerar os requisitos funcionais do sistema.
 - Autores: Enzo Benvenuti e Leonardo Guerra.
-#### Diagrama de Classes
-- Objetivo: Especificar os atributos, métodos e relações entre as classes do sistema.
-- Autor: Será produzido pelo time.
 #### GitHub
 - Objetivo: Gestão de versões dos códigos e modelos.
 - Autor: Responsabilidade coletiva da equipe.
