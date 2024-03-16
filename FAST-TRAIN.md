@@ -14,7 +14,8 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 
 # Project Model Canvas
 
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/7be0aa00-3748-4797-95ae-4935eadf942f)
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/3bf5722d-3e28-4fd8-8eda-354aa40cebbf)
+
 
 # Modelagem As Is
 
