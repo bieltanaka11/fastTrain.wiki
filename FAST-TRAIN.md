@@ -17,6 +17,29 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/3bf5722d-3e28-4fd8-8eda-354aa40cebbf)
 
 
+# ICS 
+#### Modelo de Processo de Negócio Atual (As Is)
+- Objetivo: Detalhar o processo como é atualmente executado, destacando os desafios a serem superados.
+- Autor: Elaborado em conjunto pela equipe.
+#### Modelo de Processo de Negócio Futuro (To Be)
+- Objetivo: Apresentar a proposta de melhoria do fluxo através do sistema.
+- Autor: Desenvolvido coletivamente pela equipe.
+#### Diagrama de Casos de Uso
+- Objetivo: Representar a interação entre os atores do sistema e suas respectivas funcionalidades.
+#### Modelo Canvas
+- Objetivo: Síntese do projeto em uma visão geral.
+- Autor: Criado em colaboração pela equipe.
+#### Requisitos
+- Objetivo: Enumerar os requisitos funcionais do sistema.
+- Autores: Enzo Benvenuti e Leonardo Guerra.
+#### Diagrama de Classes
+- Objetivo: Especificar os atributos, métodos e relações entre as classes do sistema.
+- Autor: Será produzido pelo time.
+#### GitHub
+- Objetivo: Gestão de versões dos códigos e modelos.
+- Autor: Responsabilidade coletiva da equipe.
+
+
 # Modelagem As Is
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/e60cfc9e-f206-450f-ba98-831d15a03a09)
