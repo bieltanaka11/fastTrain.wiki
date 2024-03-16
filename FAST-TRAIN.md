@@ -19,13 +19,14 @@ Projeto visa otimizar o uso dos trens, utilizando IA com algoritmos de escalonam
 
 # ICS 
 #### Modelo de Processo de Negócio Atual (As Is)
-- Objetivo: Detalhar o processo como é atualmente executado, destacando os desafios a serem superados.
+- Objetivo: Detalhar o processo como é atualmente executado.
 - Autor: Elaborado em conjunto pela equipe.
 #### Modelo de Processo de Negócio Futuro (To Be)
-- Objetivo: Apresentar a proposta de melhoria do fluxo através do sistema.
+- Objetivo: Apresentar a proposta de melhoria do sistema.
 - Autor: Desenvolvido coletivamente pela equipe.
 #### Diagrama de Casos de Uso
 - Objetivo: Representar a interação entre os atores do sistema e suas respectivas funcionalidades.
+- Autor: Criado em colaboração pela equipe.
 #### Modelo Canvas
 - Objetivo: Síntese do projeto em uma visão geral.
 - Autor: Criado em colaboração pela equipe.
