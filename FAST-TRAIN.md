@@ -54,6 +54,9 @@ Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos mel
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/261c8fde-5295-4fe7-a0ec-19e25cc2bc58)
 
+#### Dados de ent
+
+
 # Casos de Uso
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/86ccd8fc-c5b9-470a-9c0c-6c562656b82f)
@@ -95,37 +98,37 @@ Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos mel
 
 ### Desempenho
 
-- O sistema deve ser capaz de processar grandes volumes de dados de forma eficiente para calcular e atualizar as rotas dos trens em tempo real.
-- As consultas ao banco de dados devem ser rápidas e eficientes, garantindo tempos de resposta rápidos mesmo durante períodos de pico.
+RNF1 - O sistema deve ser capaz de processar grandes volumes de dados de forma eficiente para calcular e atualizar as rotas dos trens em tempo real.
+RNF2 - As consultas ao banco de dados devem ser rápidas e eficientes, garantindo tempos de resposta rápidos mesmo durante períodos de pico.
 
 ### Escalabilidade
 
-- O sistema deve ser capaz de lidar com um aumento significativo no número de usuários e estações sem comprometer o desempenho.
-- Deve ser possível adicionar novos servidores ou recursos de forma transparente para lidar com o crescimento do sistema.
+RNF3 - O sistema deve ser capaz de lidar com um aumento significativo no número de usuários e estações sem comprometer o desempenho.
+RNF4 - Deve ser possível adicionar novos servidores ou recursos de forma transparente para lidar com o crescimento do sistema.
 
 ### Disponibilidade
 
-- O sistema deve estar disponível durante todo o funcionamento da linha para garantir que os passageiros possam acessar informações sobre os trens e suas rotas.
+RNF5 - O sistema deve estar disponível durante todo o funcionamento da linha para garantir que os passageiros possam acessar informações sobre os trens e suas rotas.
 
-- Deve ser implementado um sistema de redundância para garantir alta disponibilidade, minimizando o tempo de inatividade em caso de falha de hardware ou software.
+RNF6 - Deve ser implementado um sistema de redundância para garantir alta disponibilidade, minimizando o tempo de inatividade em caso de falha de hardware ou software.
 
 ### Segurança
 
-- Todas as comunicações entre os diferentes componentes do sistema devem ser criptografadas para proteger os dados dos usuários.
+RNF7 - Todas as comunicações entre os diferentes componentes do sistema devem ser criptografadas para proteger os dados dos usuários.
 
-- Deve ser implementado um controle de acesso rigoroso para garantir que apenas usuários autorizados possam acessar e modificar as informações do sistema.
+RNF8 - Deve ser implementado um controle de acesso rigoroso para garantir que apenas usuários autorizados possam acessar e modificar as informações do sistema.
 
 ### Confiabilidade
 
-- O sistema deve ser robusto o suficiente para lidar com falhas de hardware ou software sem comprometer a integridade dos dados ou a funcionalidade do sistema.
+RNF9 - O sistema deve ser robusto o suficiente para lidar com falhas de hardware ou software sem comprometer a integridade dos dados ou a funcionalidade do sistema.
 
-- Deve ser implementado um sistema de backup regular para garantir a recuperação rápida em caso de perda de dados.
+RNF10 - Deve ser implementado um sistema de backup regular para garantir a recuperação rápida em caso de perda de dados.
 
 ### Manutenção
 
-- O sistema deve ser projetado de forma modular e bem documentada para facilitar a manutenção e a implementação de futuras atualizações.
+RNF11 - O sistema deve ser projetado de forma modular e bem documentada para facilitar a manutenção e a implementação de futuras atualizações.
 
-- Deve ser implementado um sistema de monitoramento para detectar e corrigir proativamente quaisquer problemas que possam surgir no sistema.
+RNF12 - Deve ser implementado um sistema de monitoramento para detectar e corrigir proativamente quaisquer problemas que possam surgir no sistema.
 
 
 ---
