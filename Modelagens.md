@@ -6,7 +6,8 @@ Atuaremos na tarefa de demanda de passageiros e capacidade de linhas e trens.
 
 # Modelagem ToBe
 
-![fasttrain](https://github.com/bieltanaka11/fastTrain/assets/85264276/9a34ad3e-1f37-4c66-b106-928fdace77d3)
+![vailogo](https://github.com/bieltanaka11/fastTrain/assets/85264276/2f784f9e-f891-4943-9e47-8f49e1d4ef94)
+
 
 #### Quantificar passageiros na estação
 - Dados de entrada: Câmeras com IA capacitadas para identificar volume de pessoas 
