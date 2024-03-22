@@ -1,3 +1,6 @@
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/3bf5722d-3e28-4fd8-8eda-354aa40cebbf)
+
+
 # Viabilidade
 
 Financeiramente é viável pois as maiores custas seriam de implementação efetiva do projeto e este gasto recairia sobre os nossos clientes.
