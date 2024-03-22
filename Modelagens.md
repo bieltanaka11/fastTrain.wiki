@@ -6,6 +6,6 @@ Atuaremos na tarefa de demanda de passageiros e capacidade de linhas e trens.
 
 # Modelagem ToBe
 
-![tobe](https://github.com/bieltanaka11/fastTrain/assets/85264276/61d7e1d2-0813-406b-b665-3e61f09d5508)
+![fasttrain](https://github.com/bieltanaka11/fastTrain/assets/85264276/9a34ad3e-1f37-4c66-b106-928fdace77d3)
 
 
