@@ -8,23 +8,23 @@ Atuaremos na tarefa de demanda de passageiros e capacidade de linhas e trens.
 
 ![fasttrain](https://github.com/bieltanaka11/fastTrain/assets/85264276/9a34ad3e-1f37-4c66-b106-928fdace77d3)
 
-Nome: Quantificar passageiros na estação
+-Nome: Quantificar passageiros na estação
 Dados de entrada: Câmeras com IA capacitadas para identificar volume de pessoas 
 Sequência de atividades: 
 Dados de saída: Quantidade de passageiros na estação 
 
 
-Nome: Diminuir tempo de parada
+-Nome: Diminuir tempo de parada
 Dados de entrada: Quantidade de passageiros na estação, horário, clima 
 Sequência de atividades: 
 Dados de saída: Novo tempo de parada estipulado
 
-Nome: Realizar tempo de parada padrão
+-Nome: Realizar tempo de parada padrão
 Dados de entrada: Quantidade de passageiros na estação, horário, clima 
 Sequência de atividades: 
 Dados de saída: Manter tempo de parada padrão
 
-Nome: Seguir para a próxima estação
+-Nome: Seguir para a próxima estação
 Dados de entrada: Solicitação de parada pelo passageiro, horário, quantidade de passageiros 
 Sequência de atividades: 
 Dados de saída: Define qual vai ser a próxima estação que vai parar.
