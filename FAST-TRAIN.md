@@ -17,13 +17,7 @@ O sistema de sinalização ferroviária engloba o gerenciamento de trens, contro
 
 A introdução do sistema de posicionamento global (GPS) eliminou a necessidade de circuitos de via, reduzindo custos de manutenção e tempo de parada, apesar de gerar um alto custo operacional. Esse sistema permite a comunicação entre os trens e um servidor no Centro de Controle Operacional (CCO). Os dados de posição do trem são transmitidos via satélite para esse servidor, que armazena informações sobre trechos e a localização de outros trens. Por meio de um software de gerenciamento, os trens recebem dados sobre as condições da via, limites de velocidade e outros parâmetros relevantes.
 
-Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos melhorias nesse sistema. Por isso utilizaremos o reuso no nível de componentes, usando como técnica o desenvolvimento baseado em componentes.
-
-
-# Project Model Canvas                 
-
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/3bf5722d-3e28-4fd8-8eda-354aa40cebbf)
-
+Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos melhorias nesse sistema. Por isso utilizaremos o reuso no nível de componentes, usando como técnica o desenvolvimento baseado em componentes.         
 
 # ICS 
 #### Modelo de Processo de Negócio Atual (As Is)
