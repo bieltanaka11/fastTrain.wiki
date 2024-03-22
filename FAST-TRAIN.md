@@ -25,21 +25,6 @@ A introdução do sistema de posicionamento global (GPS) eliminou a necessidade 
 Assim sendo, a base do sistema seria praticamente a mesma e apenas faríamos melhorias nesse sistema. Por isso utilizaremos o reuso no nível de componentes, usando como técnica o desenvolvimento baseado em componentes.         
 
 
-
-
-
-
-# Modelagem As Is
-
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/e60cfc9e-f206-450f-ba98-831d15a03a09)
-
-# Modelagem To be
-
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/261c8fde-5295-4fe7-a0ec-19e25cc2bc58)
-
-#### Dados de ent
-
-
 # Casos de Uso
 
 ![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/86ccd8fc-c5b9-470a-9c0c-6c562656b82f)
