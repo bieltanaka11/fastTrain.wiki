@@ -22,3 +22,10 @@
 - O passageiro deve ter o aplicativo para conseguir visualizar a disponibilidade nos vagões.
 - O sistema usará as câmeras internas para determinar a quantidade de pessoas dentro do vagão.
 - As câmeras usarão IA capacitada para identificar pessoas.
+
+| ID | Funcionalidades | Prioridade|
+| -------- | ----- | ----------- |
+| H01        | Solicitar parada na próxima estação     | Alta|
+| H02        | Visualizar localização dos trens |   Médio          |
+| H03        | Estimar percurso     |     Médio |
+| H04        | Visualizar disponibilidade nos vagões     | Baixo            |
