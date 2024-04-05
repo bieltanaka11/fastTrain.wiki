@@ -39,4 +39,5 @@
 
 - O passageiro visualiza e utiliza o mapa para localizar áreas relevantes.
 
-### Pós-condição: O Usuário irá visualizar o mapa do trem em tempo real.
+### Pós-condição: 
+- O Usuário irá visualizar o mapa do trem em tempo real.
