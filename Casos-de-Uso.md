@@ -6,7 +6,8 @@
 ### UC-01
 
 - Atores: Usuário e Sistema
-
+### Pré-Condição:
+- O Usuário deve estar dentro do trem.
 #### Fluxo Principal: 
 
 - Usuário aciona o botão de parada.
@@ -23,8 +24,13 @@
 
 - Sistema determina se vai realizar parada.
 
+### Pós-condição:
+- O Sistema ira sinalizar ao trem para realizar a parada na próxima estação.
+
 ### UC-02
-- Atores: Usuário
+- Atores: Usuário, Sistema.
+### Pré-Condição:
+- O Usuário deve estar na estação.
 
 #### Fluxo Principal:
 - O passageiro acessa o sistema de informações da estação.
@@ -32,3 +38,5 @@
 - O sistema exibe o mapa da estação de trem.
 
 - O passageiro visualiza e utiliza o mapa para localizar áreas relevantes.
+
+### Pós-condição: O Usuário irá visualizar o mapa do trem em tempo real.
