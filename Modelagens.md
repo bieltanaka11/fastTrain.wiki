@@ -8,6 +8,9 @@ Atuaremos na tarefa de demanda de passageiros e capacidade de linhas e trens.
 
 ![vailogo](https://github.com/bieltanaka11/fastTrain/assets/85264276/2f784f9e-f891-4943-9e47-8f49e1d4ef94)
 
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/3ac6f2b5-065e-4990-b225-bbf4b6ac4510)
+
+
 
 #### Quantificar passageiros na estação
 - Dados de entrada: Câmeras com IA capacitadas para identificar volume de pessoas 
