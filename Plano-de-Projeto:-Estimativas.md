@@ -37,4 +37,7 @@
 - Valor da Hora: R$ 70,00
 - Produtividade: 20 horas/PUC
 - Total PUC: 9.58
-- **PUC * Produtividade = 191.6** 
+- **Esforço = 191.6**
+- **Prazo = 6 Dias**
+- **Custo = R$13.412,00**
+ 
