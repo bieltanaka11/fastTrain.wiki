@@ -16,6 +16,10 @@
 
 -  Visualizar mapa em tempo real
 
+# Serviço de tarefa
+- Diminuir tempo de parada
+-
+
 # Serviços Candidatos Identificados
 
 | <<Serviço Mapa>> |
@@ -40,14 +44,14 @@
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Trem| Obter Solicitação de parada |  Implementar  |
-| | Seguir para próxima parada |  Reuso  |
-| | Obter tempo de parada padrão |  Reuso |
+| Trem|  Obter Solicitação de parada |  Implementar  |
+| |   Seguir para próxima parada |  Reuso  |
+| |  Obter tempo de parada padrão |  Reuso |
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
 | Estação | Obter quantidade de passageiros na estação |  Implementar  |
-| | Calcular tempo de parada |  Implementar  |
+| |  Calcular tempo de parada |  Implementar  |
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
