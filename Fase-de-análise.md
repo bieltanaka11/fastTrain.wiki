@@ -16,4 +16,35 @@
 
 -  Visualizar mapa em tempo real
 
+# Serviços Candidatos Identificados
 
+| <<Serviço Mapa>> |
+| -------- |
+| + Obter Localização em tempo real    |
+
+
+
+| <<Serviço Trem>> |
+| -------- |
+| + Obter solicitação de parada  |
+| + Seguir para próxima estação |
+| + Obter tempo de parada padrão |
+
+| <<Serviço Estação>> |
+| -------- |
+| + Obter quantidade de passageiros na estação    |
+| + Calcular tempo de parada |
+
+
+# Análise de Gap
+
+|Serviço candidato | Operção candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Trem | Obter Localização em tempo real |  -  |
+| | Obter Solicitação de parada |  -  |
+| | Obter Solicitação de parada |  -  |
+
+|Serviço candidato | Operção candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Estação | Obter quantidade de passageiros na estação |  -  |
+| | Obter Solicitação de parada |  -  |
