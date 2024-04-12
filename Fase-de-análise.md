@@ -38,13 +38,19 @@
 
 # Análise de Gap
 
-|Serviço candidato | Operção candidata | Cenários de Reuso |
+|Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Trem | Obter Localização em tempo real |  -  |
-| | Obter Solicitação de parada |  -  |
-| | Obter Solicitação de parada |  -  |
+| Trem| Obter Solicitação de parada |  Implementar  |
+| | Seguir para próxima parada |  Reuso  |
+| | Obter tempo de parada padrão |  Reuso |
 
-|Serviço candidato | Operção candidata | Cenários de Reuso |
+|Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Estação | Obter quantidade de passageiros na estação |  -  |
-| | Obter Solicitação de parada |  -  |
+| Estação | Obter quantidade de passageiros na estação |  Implementar  |
+| | Calcular tempo de parada |  Implementar  |
+
+|Serviço candidato | Operação candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Mapa | Obter localização em tempo real |  Reuso  |
+
+
