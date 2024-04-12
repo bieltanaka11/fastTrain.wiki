@@ -1,1 +1,1 @@
-#Operações candidatas do processo ToBe:
+# Operações candidatas do processo ToBe:
