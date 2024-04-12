@@ -1,11 +1,19 @@
 # Operações candidatas do processo ToBe:
 
-### Serviço Quantificar passageiros na estação
-- Atualizar parada
- # Operações candidatas no processo de Casos de Uso:
+- Quantificar passageiros na estação
 
-### Serviço Solicitar Parada
-- Atualizar parada
+- Diminuir tempo de parada
 
-### Serviço Visualizar mapa em tempo real
-- Atualizar mapa
+- Realizar tempo de parada padrão
+
+- Seguir para a próxima estação
+
+- Localizar trem em tempo real
+
+# Operações candidatas no processo de Casos de Uso:
+
+-  Solicitar Parada
+
+-  Visualizar mapa em tempo real
+
+
