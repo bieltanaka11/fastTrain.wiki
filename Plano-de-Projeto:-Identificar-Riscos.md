@@ -1,4 +1,5 @@
 
+# Identificação de riscos
 
 | Tipo de Risco | Possíveis Riscos |
 | -------- | ----- |
@@ -19,3 +20,12 @@
 | Tecnologia1| Problemas técnicos (Falha de hardware ou software) | Médio | Alto | Alta
 | Tecnologia2| Vulnerabilidades de Cyber Security | Baixa | Alto | Média
 | Tecnologia3| Obsolescência tecnológica | Baixo | Baixo | Baixo |
+
+
+# Plano de Contingência de Riscos
+
+| Fonte | Risco | Plano de Contingência |
+| -------- | ----- | ----- |
+| Projeto1   | Atraso na implementação | Atualizar os prazos do cronograma.|
+| Pessoas1| Vandalismo ou dano às câmeras | Ter bons fornecedores para repor rapidamente equipamentos danificados. | 
+| Tecnologia1| Problemas técnicos (Falha de hardware ou software) | Ter uma equipe técnica para monitorar o funcionamento e em prontidão para realizar a manutenção | 
