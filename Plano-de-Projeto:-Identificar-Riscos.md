@@ -6,6 +6,8 @@
 | Pessoas | 1.Vandalismo ou dano às câmeras 2. Descontentamento dos passageiros 3. Falta de colaboração entre as partes interessadas |
 | Tecnologia | 1. Problemas técnicos (Falha de hardware ou software) 2. Vulnerabilidades de Cyber Security 3. Obsolescência tecnológica |         
 
+# Tabela de riscos priorizados
+
 | ID | Riscos | Probabilidade | Impacto | Importância |
 | -------- | ----- | ----- |----- |----- |
 | Projeto1   | Atraso na implementação | Média | Alto | Alta
