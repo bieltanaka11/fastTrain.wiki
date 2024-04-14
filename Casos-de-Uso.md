@@ -3,7 +3,7 @@
 
 # Especificação dos casos de uso
 
-### UC-01
+## UC-01: Solicitar parada
 
 - Atores: Usuário e Sistema
 ### Pré-Condição:
@@ -27,7 +27,7 @@
 ### Pós-condição:
 - O Sistema ira sinalizar ao trem para realizar a parada na próxima estação.
 
-### UC-02
+## UC-02: Visualizar mapa em tempo real
 - Atores: Usuário, Sistema.
 ### Pré-Condição:
 - O Usuário deve estar na estação.
@@ -41,3 +41,33 @@
 
 ### Pós-condição: 
 - O Usuário irá visualizar o mapa do trem em tempo real.
+
+
+
+## UC-03: Visualizar tempo estimado do percurso 
+
+- Atores: Usuário, Sistema.
+### Pré-Condição:
+- O Passageiro deve inserir o destino desejado.
+
+#### Fluxo Principal:
+- O passageiro informa o destino desejado e o horário de saída.
+
+- O passageiro recebe uma previsão do tempo que gastará para chegar ao seu destino.
+
+
+### Pós-condição: 
+- O passageiro visualiza a previsão.
+
+## UC-04: Visualizar disponibilidade dos vagões 
+
+- Atores: Usuário, Sistema.
+### Pré-Condição:
+- O Passageiro deve estar na plataforma.
+
+#### Fluxo Principal:
+- O passageiro visualiza mapa de calor em uma tela na plataforma.
+
+### Pós-condição: 
+- O passageiro analisa o mapa de calor e identifica onde tem mais disponibilidade.
+
