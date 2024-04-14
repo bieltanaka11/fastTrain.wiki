@@ -16,22 +16,22 @@
 
 ### UC03: Visualizar tempo estimado do percurso
  
-- Tipo de Interação: 
-- Regra de Negócio: 
+- Tipo de Interação: O Passageiro vai interagir um visor que mostrará o tempo estimado
+- Regra de Negócio: O passageiro deve estar acessando o aplicativo
 - Entidades: 
 - Tipos de manipulação: Atualizar
 
 ### UC04: Visualizar disponibilidade dos vagões
  
-- Tipo de Interação: 
-- Regra de Negócio: 
+- Tipo de Interação: O Passageiro vai interagir um visor que mostrará a quantidade de pessoas em cada vagão
+- Regra de Negócio: O passageiro deve estar acessando o aplicativo
 - Entidades: 
 - Tipos de manipulação: Atualizar
 
 ### UC05: Quantificar os passageiros na estação
  
-- Tipo de Interação: 
-- Regra de Negócio: 
+- Tipo de Interação: Sistema irá quantificar os passageiros dentro da estação
+- Regra de Negócio: Fazer contagem apenas dos passageiros esperando o trem
 - Entidades:  
 - Tipos de manipulação: Criar e Atualizar
 
