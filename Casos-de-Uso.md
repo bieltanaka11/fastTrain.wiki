@@ -1,5 +1,5 @@
 
-![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/86ccd8fc-c5b9-470a-9c0c-6c562656b82f)
+![image](https://github.com/bieltanaka11/fastTrain/assets/85264276/6a68da43-2067-4506-adb6-81ed246cbfaf)
 
 # Especificação dos casos de uso
 
