@@ -5,18 +5,18 @@
 
 ## UC-01: Solicitar parada
 
-- Atores: Usuário e Sistema
+- Atores: Passageiro e Sistema
 ### Pré-Condição:
-- O Usuário deve estar dentro do trem.
+- O Passageiro deve estar dentro do trem.
 #### Fluxo Principal: 
 
-- Usuário aciona o botão de parada.
+- Passageiro aciona o botão de parada.
 
 - Trem recebe um alerta de parada.
 
 - Trem realiza parada na estação seguinte.
 
-- Usuário desembarca do trem
+- Passageiro desembarca do trem
 
 #### Fluxo Alternativo:
 
@@ -28,9 +28,9 @@
 - O Sistema ira sinalizar ao trem para realizar a parada na próxima estação.
 
 ## UC-02: Visualizar mapa em tempo real
-- Atores: Usuário, Sistema.
+- Atores: Passageiro, Sistema.
 ### Pré-Condição:
-- O Usuário deve estar na estação.
+- O Passageiro deve estar na estação.
 
 #### Fluxo Principal:
 - O passageiro acessa o sistema de informações da estação.
@@ -46,7 +46,7 @@
 
 ## UC-03: Visualizar tempo estimado do percurso 
 
-- Atores: Usuário, Sistema.
+- Atores: Passageiro, Sistema.
 ### Pré-Condição:
 - O Passageiro deve inserir o destino desejado.
 
@@ -61,7 +61,7 @@
 
 ## UC-04: Visualizar disponibilidade dos vagões 
 
-- Atores: Usuário, Sistema.
+- Atores: Passageiro, Sistema.
 ### Pré-Condição:
 - O Passageiro deve estar na plataforma.
 
@@ -71,3 +71,15 @@
 ### Pós-condição: 
 - O passageiro analisa o mapa de calor e identifica onde tem mais disponibilidade.
 
+## UC-05: Quantificar passageiros na estação
+
+- Atores: Passageiro, Sistema, Câmera .
+### Pré-Condição:
+- As câmeras devem estar posicionadas na plataforma.
+
+#### Fluxo Principal:
+- As câmeras quantificam a quantidade de pessoas presentes na plataforma.
+- Essa informação é fornecida para servir de base para o sistema determinar sua rota, tempo de parada e paradas.
+
+### Pós-condição: 
+- Sistema recebe informações da câmera e determina sua rota, tempo de parada e paradas.
