@@ -14,26 +14,26 @@
 - Entidades: Mapa 
 - Tipos de manipulação: Atualizar
 
-### UC03: Visualizar mapa em tempo real 
+### UC03: 
  
-- Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
-- Regra de Negócio: O passageiro deve estar acessando o aplicativo
-- Entidades: Mapa 
-- Tipos de manipulação: Atualizar
+- Tipo de Interação: 
+- Regra de Negócio: 
+- Entidades: 
+- Tipos de manipulação: 
 
-### UC04: Visualizar mapa em tempo real 
+### UC04: 
  
-- Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
-- Regra de Negócio: O passageiro deve estar acessando o aplicativo
-- Entidades: Mapa 
-- Tipos de manipulação: Atualizar
+- Tipo de Interação: 
+- Regra de Negócio: 
+- Entidades: 
+- Tipos de manipulação: 
 
-### UC05: Visualizar mapa em tempo real 
+### UC05: 
  
-- Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
-- Regra de Negócio: O passageiro deve estar acessando o aplicativo
-- Entidades: Mapa 
-- Tipos de manipulação: Atualizar
+- Tipo de Interação: 
+- Regra de Negócio: 
+- Entidades:  
+- Tipos de manipulação: 
 
 
 # Estimativa baseada em Pontos de UC
