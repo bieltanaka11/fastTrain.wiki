@@ -14,6 +14,27 @@
 - Entidades: Mapa 
 - Tipos de manipulação: Atualizar
 
+### UC03: Visualizar mapa em tempo real 
+ 
+- Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
+- Regra de Negócio: O passageiro deve estar acessando o aplicativo
+- Entidades: Mapa 
+- Tipos de manipulação: Atualizar
+
+### UC04: Visualizar mapa em tempo real 
+ 
+- Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
+- Regra de Negócio: O passageiro deve estar acessando o aplicativo
+- Entidades: Mapa 
+- Tipos de manipulação: Atualizar
+
+### UC05: Visualizar mapa em tempo real 
+ 
+- Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
+- Regra de Negócio: O passageiro deve estar acessando o aplicativo
+- Entidades: Mapa 
+- Tipos de manipulação: Atualizar
+
 
 # Estimativa baseada em Pontos de UC
 
@@ -21,7 +42,10 @@
 | -------- | ----- | ----------- | ----------- | ------------- | ---------- |
 | UC01: Solicitar parada      | 2 | 1 | 1 | 3 | 7 |
 | UC02: Visualizar mapa em tempo real | 3 | 1 | 1 | 3 |8 |
-|  |  |          |    |  | 15 |
+| UC03:  | | |  |  | |
+| UC04:  |  |  |  |  | |
+| UC05: l |  |  |  |  | |
+|  |  |          |    |  |  |
 
 # Estimativa baseada em Pontos em PUC:
 
@@ -29,7 +53,10 @@
 | -------- | ----- | ----------- | ----------- | ------------- | ---------- |  ------- | ---------| -------- | --- |
 | UC01: Solicitar parada      | 2 | 1 | 1 | 3 | 7 | 1 | 7 | 23 | 4.48 |
 | UC02: Visualizar mapa em tempo real | 3 | 1 | 1 | 3 | 8 | 1 | 8 | 23 | 5.1 |
-|  |  |          |    |  |   |  |  |  |9.58|
+| UC03:  |  |  |  |  |  |  |  |  |  |
+| UC04:  |  |  |  |  |  |  |  |  |  |
+| UC05:  |  |  |  |  |  |  |  |  |  |
+|  |  |          |    |  |   |  |  |  ||
 
 # Cálculo do esforço, prazo e custo do projeto
 - Tamanho da equipe: 4
