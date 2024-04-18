@@ -54,7 +54,6 @@
 | |   Seguir para próxima parada |  Reuso  |
 | |  Obter tempo de parada padrão |  Reuso |
 | |  Obter tempo estimado de percurso | Implementar |
-| |  Obter tempo estimado de percurso | Implementar |
 | |  Obter disponibilidade dos vagões | Implementar |
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
