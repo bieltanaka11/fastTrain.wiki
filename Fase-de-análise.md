@@ -16,6 +16,10 @@
 
 -  Visualizar mapa em tempo real
 
+-  Visualizar disponibilidade dos vagões
+
+- Visualizar tempo estimado do percurso
+
 # Serviço de tarefa
 - Diminuir tempo de parada
 
@@ -33,6 +37,8 @@
 | + Obter solicitação de parada  |
 | + Seguir para próxima estação |
 | + Obter tempo de parada padrão |
+| + Obter tempo estimado de percurso |
+| + Obter disponibilidade dos vagões|
 
 | <<Serviço Estação>> |
 | -------- |
@@ -47,6 +53,9 @@
 | Trem|  Obter Solicitação de parada |  Implementar  |
 | |   Seguir para próxima parada |  Reuso  |
 | |  Obter tempo de parada padrão |  Reuso |
+| |  Obter tempo estimado de percurso | Implementar |
+| |  Obter tempo estimado de percurso | Implementar |
+| |  Obter disponibilidade dos vagões | Implementar |
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
