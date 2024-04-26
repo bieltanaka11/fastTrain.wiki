@@ -2,8 +2,6 @@
 
 - Quantificar passageiros na estação
 
-- Diminuir tempo de parada
-
 - Realizar tempo de parada padrão
 
 - Seguir para a próxima estação
@@ -35,6 +33,12 @@
 | + Quantificação de passageiros na estação   |
 | + Determinar tempo de parada   |
 
+| <<Serviço Determinar disponibilidade dos vagões>> |
+| -------- |
+| Serviço Tipo: Tarefa   |
+| + Verificar disponibilidade dos vagões   |
+
+
 
 # Serviços Candidatos Identificados
 
@@ -42,13 +46,16 @@
 | -------- |
 | Serviço Tipo: Utilitário    |
 | + Localizar trem em tempo real  |
+| + Exibir mapa em tempo real |
 
 
 
 | <<Serviço Trem>> |
 | -------- |
 | Serviço Tipo: Entidade    |
-| ||
+| + Receber alerta de parada|
+| + Verificar disponibilidade dos vagões |
+
 
 | <<Serviço Estação>> |
 | -------- |
@@ -60,12 +67,14 @@
 | -------- |
 | Serviço Tipo: Entidade    |
 | + Seguir para próxima estação |
+| + Realizar parada na próxima estação |
 
 
 | <<Serviço Parada>> |
 | -------- |
 | Serviço Tipo: Entidade    |
 | + Realizar tempo de parada padrão |
+| + Determinar tempo de parada |
 
 
 
