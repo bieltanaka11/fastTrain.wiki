@@ -68,6 +68,8 @@
 - O Passageiro deve estar na plataforma.
 
 #### Fluxo Principal:
+- Sistema utiliza das câmeras de calor para verificar disponibilidade do vagão.
+
 - O passageiro visualiza mapa de calor em uma tela na plataforma.
 
 ### Pós-condição: 
@@ -81,7 +83,7 @@
 
 #### Fluxo Principal:
 - As câmeras quantificam a quantidade de pessoas presentes na plataforma.
-- Essa informação é fornecida para servir de base para o sistema determinar sua rota, tempo de parada e paradas.
+- Sistema utiliza essa informação  para servir de base para determinar sua rota, tempo de parada e paradas.
 
 ### Pós-condição: 
 - Sistema recebe informações da câmera e determina sua rota, tempo de parada e paradas.
