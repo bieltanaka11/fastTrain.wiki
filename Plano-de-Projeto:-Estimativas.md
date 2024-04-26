@@ -25,7 +25,7 @@
  
 - Tipo de Interação: O Passageiro vai interagir um visor que mostrará a quantidade de pessoas em cada vagão
 - Regra de Negócio: O passageiro deve estar acessando o aplicativo
-- Entidades: Vagão
+- Entidades: Trem
 - Tipos de manipulação: Atualizar
 
 ### UC05: Quantificar os passageiros na estação
