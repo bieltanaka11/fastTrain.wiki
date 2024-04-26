@@ -38,9 +38,9 @@
 
 # Serviços Candidatos Identificados
 
-| <<Serviço Mapa>> |
+| <<Serviço Localizar Trem>> |
 | -------- |
-| Serviço Tipo: Entidade    |
+| Serviço Tipo: Utilitário    |
 | + Localizar trem em tempo real  |
 
 
@@ -56,7 +56,7 @@
 | + Quantificar passageiros na estação |
 
 
-| <<Serviço Vagão>> |
+| <<Serviço Percurso>> |
 | -------- |
 | Serviço Tipo: Entidade    |
 | + Seguir para próxima estação |
