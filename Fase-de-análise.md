@@ -32,8 +32,8 @@
 | <<Serviço Determinar tempo de parada>> |
 | -------- |
 | Serviço Tipo: Tarefa   |
-| + Obter quantidade de passageiros na estação   |
-| + Calcular com base na quantidade de passageiros os tempo de parada   |
+| + Quantificação de passageiros na estação   |
+| + Determinar tempo de parada   |
 
 
 # Serviços Candidatos Identificados
