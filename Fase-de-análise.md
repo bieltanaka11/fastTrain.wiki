@@ -41,7 +41,7 @@
 | <<Serviço Mapa>> |
 | -------- |
 | Serviço Tipo: Entidade    |
-|    |
+| + Localizar trem em tempo real  |
 
 
 
@@ -53,16 +53,19 @@
 | <<Serviço Estação>> |
 | -------- |
 | Serviço Tipo: Entidade    |
+| + Quantificar passageiros na estação |
 
 
 | <<Serviço Vagão>> |
 | -------- |
 | Serviço Tipo: Entidade    |
+| + Seguir para próxima estação |
 
 
 | <<Serviço Parada>> |
 | -------- |
 | Serviço Tipo: Entidade    |
+| + Realizar tempo de parada padrão |
 
 
 
