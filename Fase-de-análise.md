@@ -12,13 +12,19 @@
 
 # Operações candidatas no processo de Casos de Uso:
 
--  Solicitar Parada
+-  Receber alerta de parada
 
--  Visualizar mapa em tempo real
+-  Realizar parada na próxima estação
 
--  Visualizar disponibilidade dos vagões
+-  Exibir mapa em tempo real
 
-- Visualizar tempo estimado do percurso
+-  Calcular tempo estimado do percurso
+ 
+-  Disponibilidade dos vagões
+
+-  Quantificação de passageiros na estação
+ 
+-  Determinar tempo de parada
 
 # Serviço de tarefa
 - Diminuir tempo de parada
