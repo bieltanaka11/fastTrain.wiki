@@ -97,8 +97,8 @@
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Trem| Receber alerta de parada |  |
-| |   Verificar disponibilidade dos vagões |  |
+| Trem| Receber alerta de parada | Implementar |
+| |   Verificar disponibilidade dos vagões | Reuso |
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
