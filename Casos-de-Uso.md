@@ -83,6 +83,7 @@
 
 #### Fluxo Principal:
 - As câmeras quantificam a quantidade de pessoas presentes na plataforma.
+
 - Sistema utiliza essa informação  para servir de base para determinar sua rota, tempo de parada e paradas.
 
 ### Pós-condição: 
