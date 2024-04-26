@@ -18,7 +18,7 @@
 
 -  Calcular tempo estimado do percurso
  
--  Disponibilidade dos vagões
+-  Verificar disponibilidade dos vagões
 
 -  Quantificação de passageiros na estação
  
