@@ -11,7 +11,7 @@
  
 - Tipo de Interação: O Passageiro vai interagir com o mapa em tempo real
 - Regra de Negócio: O passageiro deve estar acessando o aplicativo
-- Entidades: Mapa 
+- Entidades: Trem
 - Tipos de manipulação: Atualizar
 
 ### UC03: Visualizar tempo estimado do percurso
