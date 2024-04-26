@@ -57,6 +57,16 @@
 | + Obter quantidade de passageiros na estação    |
 | + Calcular tempo de parada |
 
+| <<Serviço Vagão>> |
+| -------- |
+| + Obter quantidade de passageiros na estação    |
+| + Calcular tempo de parada |
+
+| <<Serviço Parada>> |
+| -------- |
+| + Obter quantidade de passageiros na estação    |
+| + Calcular tempo de parada |
+
 
 # Análise de Gap
 
