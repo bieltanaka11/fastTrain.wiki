@@ -82,19 +82,35 @@
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Trem|  Obter Solicitação de parada |  Implementar  |
-| |   Seguir para próxima parada |  Reuso  |
-| |  Obter tempo de parada padrão |  Reuso |
-| |  Obter tempo estimado de percurso | Implementar |
-| |  Obter disponibilidade dos vagões | Implementar |
+| Determinar Tempo de parada |   |  Implementar  |
+| |    |  Reuso  |
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Estação | Obter quantidade de passageiros na estação |  Implementar  |
-| |  Calcular tempo de parada |  Implementar  |
+| Determinar disponibilidade dos vagões|   |  Implementar  |
+
 
 |Serviço candidato | Operação candidata | Cenários de Reuso |
 | -------- | -------------- | ------------- |
-| Mapa | Obter localização em tempo real |  Reuso  |
+| Localizar Trem|   |  Implementar  |
+| |    |  Reuso  |
 
+|Serviço candidato | Operação candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Trem|  |  Implementar  |
+| |    |  Reuso  |
+
+|Serviço candidato | Operação candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Estação|  |  Implementar  |
+
+|Serviço candidato | Operação candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Percurso|  |  Implementar  |
+| |    |  Reuso  |
+
+|Serviço candidato | Operação candidata | Cenários de Reuso |
+| -------- | -------------- | ------------- |
+| Parada|  |  Implementar  |
+| |    |  Reuso  |
 
