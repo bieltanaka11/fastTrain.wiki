@@ -40,32 +40,30 @@
 
 | <<Serviço Mapa>> |
 | -------- |
-| + Obter Localização em tempo real    |
+| Serviço Tipo: Entidade    |
+|    |
 
 
 
 | <<Serviço Trem>> |
 | -------- |
-| + Obter solicitação de parada  |
-| + Seguir para próxima estação |
-| + Obter tempo de parada padrão |
-| + Obter tempo estimado de percurso |
-| + Obter disponibilidade dos vagões|
+| Serviço Tipo: Entidade    |
+| ||
 
 | <<Serviço Estação>> |
 | -------- |
-| + Obter quantidade de passageiros na estação    |
-| + Calcular tempo de parada |
+| Serviço Tipo: Entidade    |
+
 
 | <<Serviço Vagão>> |
 | -------- |
-| + Obter quantidade de passageiros na estação    |
-| + Calcular tempo de parada |
+| Serviço Tipo: Entidade    |
+
 
 | <<Serviço Parada>> |
 | -------- |
-| + Obter quantidade de passageiros na estação    |
-| + Calcular tempo de parada |
+| Serviço Tipo: Entidade    |
+
 
 
 # Análise de Gap
