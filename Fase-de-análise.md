@@ -27,7 +27,12 @@
 -  Determinar tempo de parada
 
 # Serviço de tarefa
-- Diminuir tempo de parada
+
+
+| <<Serviço Determinar tempo de parada>> |
+| -------- |
+| + Obter quantidade de passageiros na estação   |
+| + Calcular com base na quantidade de passageiros os tempo de parada   |
 
 
 # Serviços Candidatos Identificados
