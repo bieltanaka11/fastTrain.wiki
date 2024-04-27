@@ -66,5 +66,5 @@
 - Total PUC: 25.53
 - **Esforço = 511**
 - **Prazo = 22 Dias**
-- **Custo = R$35,280.00**
+- **Custo = R$36,960.00**
  
