@@ -5,6 +5,6 @@ Cronograma e Orçamento
 
 Diagrama de Gantt
 
-![1](https://github.com/bieltanaka11/fastTrain/assets/85264276/f1a71e6d-13fb-4e34-8b27-3cea34897b61)
+![2](https://github.com/bieltanaka11/fastTrain/assets/85264276/a4dfbed8-2667-42d7-b2f7-06b106e2203b)
 
 
