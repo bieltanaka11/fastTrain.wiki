@@ -63,3 +63,31 @@
 | → Input: horário atual: current_hour |
 | → Input: horário de chegada: arriving_hour |
 | → Output: quantidade pessoas na estação : qtd_station |
+
+
+# Serviço Trem
+
+
+| << Mensagem >> | 
+| -------- |
+| now_station: string |
+| next_station: string |
+| last_station: string |
+| current_hour: date | 
+| arriving_hour: date |
+| stop_req: boolean |
+| stop: boolean |
+| pp_vagao: int|
+
+
+| << Interface Serviço>> | 
+| -------- |
+| + Receber alerta de parada |
+| → Input: parada solicitada: stop_req |
+| → Input: tempo calculado: new_tmp_parada |
+| → Input: horário atual: current_hour |
+| → Input: horário de chegada: arriving_hour |
+| → Output: sinal de parar na próxima estação : stop|
+| + Verificar disponibilidade de vagões |
+| → Input: quantidade de pessoas por vagão: pp_vagao|
+| → Output: quantidade pessoas nos vagões: qtd_station |
