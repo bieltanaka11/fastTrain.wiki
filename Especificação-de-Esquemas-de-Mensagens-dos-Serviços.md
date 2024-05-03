@@ -91,3 +91,28 @@
 | + Verificar disponibilidade de vagões |
 | → Input: quantidade de pessoas por vagão: pp_vagao|
 | → Output: quantidade pessoas nos vagões: qtd_station |
+
+# Serviço Localizar Trem
+
+
+| << Mensagem >> | 
+| -------- |
+| now_station: string |
+| next_station: string |
+| last_station: string |
+| current_hour: date | 
+| arriving_hour: date |
+| current_location: string|
+
+
+| << Interface Serviço>> | 
+| -------- |
+| + Localizar trem em tempo real |
+| → Input: última estação: last_station|
+| → Input: tempo calculado: new_tmp_parada |
+| → Input: horário atual: current_hour |
+| → Input: horário de chegada: arriving_hour |
+| → Output: sinal de parar na próxima estação : stop|
+| + Verificar disponibilidade de vagões |
+| → Input: quantidade de pessoas por vagão: pp_vagao|
+| → Output: quantidade pessoas nos vagões: qtd_station |
