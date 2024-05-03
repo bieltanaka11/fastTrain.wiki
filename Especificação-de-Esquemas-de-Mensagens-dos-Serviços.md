@@ -41,3 +41,25 @@
 | → Input: horário atual: current_hour |
 | → Output: horário de chegada: arriving_hour |
 
+
+# Serviço Estação
+
+
+| << Mensagem >> | 
+| -------- |
+| qtd_station: int |
+| arriving_hour: date |
+| last_station: string |
+| current_hour: date | 
+| tmp_parada_default: float |
+| new_tmp_parada: float |
+
+
+| << Interface Serviço>> | 
+| -------- |
+| + Quantificar passageiros na estação |
+| → Input: tempo padrão : tmp_parada_default |
+| → Input: tempo calculado: new_tmp_parada |
+| → Input: horário atual: current_hour |
+| → Input: horário de chegada: arriving_hour |
+| → Output: quantidade pessoas na estação : qtd_station |
