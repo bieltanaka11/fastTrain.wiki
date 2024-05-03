@@ -1,3 +1,5 @@
+
+***
 # Especificação de Políticas e SLA's das Operações dos Serviços
 
 
@@ -33,3 +35,5 @@
 
 **Disponibilidade** - Por se tratar de um serviço simples, que apenas recebe o sinal dos passageiros e envia para a central programar a parada. Deve-se garantir que esteja disponível 24x7 e que continue atuando ainda que hajam diversidades, mesmo com falhas de hardware e/ou software. 
 
+
+***
