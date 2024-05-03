@@ -16,3 +16,28 @@
 | → Input: quantidade pessoas na estação : qtd_station |
 | → Input: hora na estação : hour |
 | → Output: tempo calculado: new_tmp_parada |
+
+# Serviço Percurso
+
+
+| << Mensagem >> | 
+| -------- |
+| now_station: string |
+| next_station: string |
+| last_station: string |
+| current_hour: date | 
+| arriving_hour: date |
+| stop_req: boolean |
+
+
+| << Interface Serviço>> | 
+| -------- |
+| + Seguir para próxima estação |
+| → Input: estação atual : now_station |
+| → Input: próxima estação: next_station |
+| → Input: parada solicitada: stop_req |
+| + Realizar parada na próxima estação |
+| → Input: última estação : last_station|
+| → Input: horário atual: current_hour |
+| → Output: horário de chegada: arriving_hour |
+
