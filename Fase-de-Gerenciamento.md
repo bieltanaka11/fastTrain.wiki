@@ -10,3 +10,6 @@ Métrica 2 - Flag para verificar se estamos calculando a hora de chegada correta
 
 Métrica 3 - Se a quantidade de vagões calculada estiver 50% diferente da média pro horário, vamos acionar a equipe de DevOps.
 
+### Possíveis incidentes
+
+Métrica 1 - 
