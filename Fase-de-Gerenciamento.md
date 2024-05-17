@@ -1,14 +1,17 @@
 # Fase de Gerenciamento
 
-## Serviço trem
+## Serviço Determinar tempo de parada
 
 ### Métricas para garantir funcionamento do serviço:
 
-Métrica 1 (Desempenho) - Monitorar o tempo médio necessário para processar consultas ao banco de dados relacionadas ao cálculo e atualização das rotas dos trens.
+#### Métrica 1 (Desempenho) - Monitorar o tempo médio necessário para processar consultas ao banco de dados relacionadas ao cálculo e atualização das rotas dos trens.
+- Tipo de Alerta para a Equipe de DevOps: Alerta de Desempenho
 
-Métrica 2 (Disponibilidade) - Monitorar o tempo total de inatividade do serviço durante um período específico.
+#### Métrica 2 (Disponibilidade) - Monitorar o tempo total de inatividade do serviço durante um período específico.
+- Tipo de Alerta para a Equipe de DevOps: Alerta de Disponibilidade
 
-Métrica 3 (Segurança) - Registrar e monitorar tentativas de acesso não autorizado ao sistema de determinação de tempo de parada.
+#### Métrica 3 (Segurança) - Registrar e monitorar tentativas de acesso não autorizado ao sistema de determinação de tempo de parada.
+- Tipo de Alerta para a Equipe de DevOps: Alerta de Segurança
 
 ### Possíveis incidentes
 
@@ -34,3 +37,18 @@ Métrica 3 (Segurança)- Se forem detectadas múltiplas tentativas de acesso nã
 - Revisão de Políticas de Segurança: Revisar e fortalecer as políticas de segurança, incluindo políticas de senha, controle de acesso e autenticação multifatorial, conforme necessário.
 - Auditoria de Acesso: Realizar auditorias regulares de acesso para identificar e revogar privilégios de usuários não autorizados.
 - Atualização de Patches de Segurança: Manter o sistema atualizado com os patches de segurança mais recentes e implementar correções de vulnerabilidades conforme necessário.
+
+
+### Métricas de negócio
+
+#### Métrica 1
+- Esta métrica avalia a precisão das previsões feitas pelo serviço em relação aos horários reais de parada. Quanto mais precisa for a previsão, maior será a confiabilidade do serviço em fornecer informações precisas sobre os horários de parada, garantindo uma experiência confiável para os usuários.
+
+#### Métrica 2
+- Essa métrica, o tempo médio de resposta, calcula quanto tempo leva para o serviço responder a uma solicitação de um usuário. Uma resposta rápida e oportuna é fundamental para assegurar a eficiência e a agilidade do serviço em fornecer informações sobre os horários de parada. Isso não só atende às expectativas dos usuários, mas também garante uma experiência satisfatória, permitindo que eles planejem suas viagens de forma eficaz e sem contratempos.
+
+#### Métrica 3
+- Esta métrica mede com que frequência o serviço é atualizado com novos dados em tempo real. Manter os usuários informados sobre eventuais alterações ou atrasos nos horários de parada é crucial para garantir que eles tenham acesso às informações mais recentes e possam planejar suas viagens de forma adequada, aumentando a confiabilidade e a utilidade do serviço.
+
+#### Métrica 4
+- Essa métrica, a taxa de satisfação do usuário, avalia a satisfação geral dos usuários com o serviço de determinação do tempo de parada. Identificar o nível de satisfação dos usuários é crucial para garantir uma experiência positiva e atender às suas necessidades. Feedbacks positivos indicam um serviço eficaz e confiável, enquanto feedbacks negativos podem apontar áreas de melhoria necessárias para garantir a satisfação contínua dos usuários.
